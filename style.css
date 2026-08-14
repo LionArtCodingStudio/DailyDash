@@ -10,7 +10,7 @@
     text-align: center;
     border-radius: 8px;
 }
-
+/* Navigation styles */
 .nav {
     background-color: #333;
     color: #fff;
@@ -80,7 +80,7 @@ position: relative;
     justify-content: center;
     
 }
-
+/* Card styles */
 .card {
     margin: 10px;
     justify-content: center;
@@ -92,7 +92,6 @@ position: relative;
 .card h2{
     justify-content: center;
     align-items: center;
-    min-width: 200px;
     flex-wrap:wrap;
     display: inline-flex;
     background-color: #fff;
@@ -105,7 +104,6 @@ position: relative;
 .card-content {
     justify-content: center;
     align-items: center;
-    max-width: 200px;
     flex-wrap:wrap;
     display: inline-flex;
     background-color: #fff;
@@ -116,12 +114,21 @@ position: relative;
 
 }
 
-.pill {
-    display: inline-block;
+.pill-no-read, .pill-multi-read, .pill-unknown {
+    display: flexbox;
     padding: 5px 10px;
     margin: 5px;
-    background-color: #007bff;
     color: #fff;
     border-radius: 20px;
     font-size: 14px;
 }    
+.pill-no-read {
+    background-color: #ff3535; /* Red */
+}
+.pill-multi-read {
+    background-color: #236fad; /* Green */
+}
+.pill-unknown {
+    background-color: #353535; /* Blue */
+}
+/*--------------------------------------*/
